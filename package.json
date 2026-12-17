@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "description": "Hill Rush: Turbo Trails \u2014 a smooth physics hill-climbing driving game with 12 vehicles, 10 maps, 8 modes, fuel stations, weight-based jump physics and \u09ac\u09be\u0982\u09b2\u09be/English UI.",
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.0"
+  },
+  "name": "hill-rush-turbo-trails",
+  "private": true,
+  "scripts": {
+    "build": "tsc -b && vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "version": "2.0.0"
+}

@@ -1,5 +1,7 @@
 # Hill Rush: Turbo Trails
 
+### ▶ [Play live in your browser](https://ajoy12roy.github.io/hill-rush-turbo-trails/)
+
 **12 vehicles · 10 worlds · 8 modes · endless hills.** A smooth, physics-based hill-climbing driving game that runs in any modern browser — PC and mobile — built with React, TypeScript and HTML5 Canvas. Every vehicle, landscape and sound is generated in code: no image files, no audio files, no backend.
 
 ![Hill Rush: Turbo Trails gameplay](docs/preview.jpg)
